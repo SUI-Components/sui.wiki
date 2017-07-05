@@ -36,8 +36,8 @@ before:
 // package.json
 {
   "scripts": {
-    "phoenix": "rm -Rf node_modules && npm i && sui-studio clean-modules && sui-studio run-all npm i",
-    "start": "NODE_ENV=development sui-studio start"
+    "phoenix": "rm -Rf node_modules && npm i && suistudio clean-modules && suistudio run-all npm i",
+    "start": "NODE_ENV=development suistudio start"
   }
 }
 ```
@@ -47,8 +47,8 @@ after:
 // package.json
 {
   "scripts": {
-    "phoenix": "rm -Rf node_modules && npm i && suistudio clean-modules && suistudio run-all npm i",
-    "start": "NODE_ENV=development suistudio start"
+    "phoenix": "rm -Rf node_modules && npm i && sui-studio clean-modules && sui-studio run-all npm i",
+    "start": "NODE_ENV=development sui-studio start"
   },
   "config": {
     "sui-studio": {
