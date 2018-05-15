@@ -25,7 +25,7 @@ $ sui-precommit install
 >  **Make sure you first remove the pre-commit and pre-push hooks from the
 `.git/hooks` directory. `sui-precommit install` will not overwrite them.**
 
-Now your package.json to have the following changes
+Now your package.json should have the following changes
 
 ```js
 {
